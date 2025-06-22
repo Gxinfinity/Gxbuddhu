@@ -8,24 +8,24 @@ from pyrogram import filters
 load_dotenv()
 
 # Get this value from my.telegram.org/apps
-API_ID = int(getenv("API_ID", "22565342"))
-API_HASH = getenv("API_HASH", "75e035926f72f2f4155a6f5f6e64be03")
+API_ID = int(getenv("API_ID", "20346025"))
+API_HASH = getenv("API_HASH", "d34558796860a173cb5c918968fe85a0 api hash")
 
 # Get your token from @BotFather on Telegram.
 BOT_TOKEN = getenv("BOT_TOKEN","7762008642:AAGzyNKl7npZviatZ7dRngbYxNtaAkQGYKE")
 
 # Get your mongo url from cloud.mongodb.com
 MONGO_DB_URI = getenv("MONGO_DB_URI", "mongodb+srv://knight4563:knight4563@cluster0.a5br0se.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
-MUSIC_BOT_NAME = getenv("MUSIC_BOT_NAME", "leo_musicz_bot")
+MUSIC_BOT_NAME = getenv("MUSIC_BOT_NAME", "CuddleBuddhuu_Bot")
 PRIVATE_BOT_MODE = getenv("PRIVATE_BOT_MODE", None)
 
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 100000))
 
 # Chat id of a group for logging bot's activities
-LOGGER_ID = int(getenv("LOGGER_ID", -1002881119599))
+LOGGER_ID = int(getenv("LOGGER_ID", -1002681996584))
 
 # Get this value from @BRANDRD_ROBOT on Telegram by /id
-OWNER_ID = int(getenv("OWNER_ID", "7926944005"))
+OWNER_ID = int(getenv("OWNER_ID", "6514377146"))
 
 ## Fill these variables if you're deploying on heroku.
 # Your heroku app name
@@ -76,7 +76,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", 1073741824))
 
 # Get your pyrogram v2 session from @BRANDEDSTRINGSESSION_BOT on Telegram
 STRING1 = getenv("STRING_SESSION",  None)
-STRING2 = getenv("STRING_SESSION2", "BQFYUd4AkVjGeCzSGzqd7OdkMyLtZ373VPK5ZFihSAgdfuS7ccs-kfHSGE1Lz5yvvXQroBg9Q_XQfmTvHgllIRlcZBwNdB4OQjRQmspcMBa5gFQCWN_4Vw7lhsA-6Hanfts29gWEUAfWJj1Lt4sI29a7ufq9k4oPThym31akZQBscakrugQf-Ed2QwCnORyOzn8-nTzZaVRduBjldci1doBx0n1d8prsS2xLTm9gBbYWsnVfZePFE5l0OJbTSz62w7vLM0qQPMjS6FKXllxkcriO5Dc5RGsKGVwJ-boT0bUrOqM4fV3jB_WLsKiEG7bv4jA-O0zYBgH7LRwU2gi7EGvGjy8ZgQAAAAHQda6jAA")
+STRING2 = getenv("STRING_SESSION2", "BQE2dKkAueBVH8HaKDrq4jfnfxubMKzp7Jmo8coP-lY9e5futjkvevXDUBYYJXSYLKk-uM7jD3Y4r457fXPBWlPefN2m3KHxQ0tDk1IFIHYIuO6sJfsdJF4TMCkqfUKzQkQVrO9jlBvnnvxUjRrZV8LJduybFdH93Cq33WpNt8WrxPHnoGzE3rbqYc7GHRtZqw4BTyIDq8k9vjSsU7YMGpyBRr5QRdPRFJRmnYsNzr3gjblgVVevSrs_JPluyGiRqOVQWxZ-Oh8OOHKv697EfHt71MSGD7BV8qJTLFWemWoOKFq-ULBTUrXrbBFF1nSmtPjSR6Cz2oD-SxjR-aVaIumUcnzcxQAAAAHDEzCCAA")
 STRING3 = getenv("STRING_SESSION3", None)
 STRING4 = getenv("STRING_SESSION4", None)
 STRING5 = getenv("STRING_SESSION5", None)
@@ -91,7 +91,7 @@ autoclean = []
 confirmer = {}
 
 
-START_IMG_URL = getenv("START_IMG_URL", "https://files.catbox.moe/31xt8l.jpg")
+START_IMG_URL = getenv("START_IMG_URL", "https://files.catbox.moe/q7lyrx.jpg")
 PING_IMG_URL = getenv("PING_IMG_URL", "https://graph.org/file/40b5617c674e66d94ca91-eb57d11a9f60e230c6.jpg")
 PLAYLIST_IMG_URL = "https://files.catbox.moe/rzp6wh.jpg"
 STATS_IMG_URL = "https://files.catbox.moe/2bjhiv.jpg"
