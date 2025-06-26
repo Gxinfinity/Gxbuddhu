@@ -2,24 +2,23 @@
 # http://curl.haxx.se/rfc/cookie_spec.html
 # This is a generated file!  Do not edit.
 
-.youtube.com        TRUE        /        TRUE        1758270721        VISITOR_INFO1_LIVE        mmhYWeZQYgE
-.youtube.com        TRUE        /        TRUE        1758270721        VISITOR_PRIVACY_METADATA        CgJJThIEGgAgQQ%3D%3D
-.youtube.com        TRUE        /        TRUE        1758270721        __Secure-ROLLOUT_TOKEN        CPv46fSrgK3xFxCGleGS5Z-MAxjtovqS5Z-MAw%3D%3D
-.youtube.com        TRUE        /        TRUE        1749501507        GPS        1
-.youtube.com        TRUE        /        TRUE        1781035769        __Secure-1PSIDTS        sidts-CjEB5H03PxZJFhmqNL-0ujzxQMOd-27tc3g_KnhyblAYxbMkQ1308lL6w0ZFgxuX4giMEAA
-.youtube.com        TRUE        /        TRUE        1781035769        __Secure-3PSIDTS        sidts-CjEB5H03PxZJFhmqNL-0ujzxQMOd-27tc3g_KnhyblAYxbMkQ1308lL6w0ZFgxuX4giMEAA
-.youtube.com        TRUE        /        FALSE        1784059769        HSID        ARIh5CHUHSoYMBLYT
-.youtube.com        TRUE        /        TRUE        1784059769        SSID        AjaBfWD1UEB5Z8gok
-.youtube.com        TRUE        /        FALSE        1784059769        APISID        QauMavZSVBsOnV1L/Az35uTPtonAx_1E42
-.youtube.com        TRUE        /        TRUE        1784059769        SAPISID        2gWI2ge8KHt2-Leb/AMSqgYjXbNw1Aai1x
-.youtube.com        TRUE        /        TRUE        1784059769        __Secure-1PAPISID        2gWI2ge8KHt2-Leb/AMSqgYjXbNw1Aai1x
-.youtube.com        TRUE        /        TRUE        1784059769        __Secure-3PAPISID        2gWI2ge8KHt2-Leb/AMSqgYjXbNw1Aai1x
-.youtube.com        TRUE        /        FALSE        1784059769        SID        g.a000xwiPmUFflpcecg5O2I-n2HHtfHowaYyY1JsRlR6MBI0z_G_nyFKhhCwukPtTD44nbYujPAACgYKAb0SARESFQHGX2MiEllyn4Koo23F8W-Z8dkIrhoVAUF8yKomt_ZYwiYMMs-b7IDF0Dyg0076
-.youtube.com        TRUE        /        TRUE        1784059769        __Secure-1PSID        g.a000xwiPmUFflpcecg5O2I-n2HHtfHowaYyY1JsRlR6MBI0z_G_nxmoe03cOFYCHayThxpQHkQACgYKASQSARESFQHGX2Mi1BziEFYcRzbfPFq9zv66lxoVAUF8yKoQPvTYXXklTbdjgsoWCFcb0076
-.youtube.com        TRUE        /        TRUE        1784059769        __Secure-3PSID        g.a000xwiPmUFflpcecg5O2I-n2HHtfHowaYyY1JsRlR6MBI0z_G_nGFOZYKyjIUvgvbqMHsa-DwACgYKAd0SARESFQHGX2Miv0UpQ8LG2aEWNFj_7eR6FxoVAUF8yKqEvOqOFjitbriLwiaSAQ-N0076
-.youtube.com        TRUE        /        TRUE        1784059773        LOGIN_INFO        AFmmF2swRQIhALwCGcGTpNaE8JWz7JHMk0MVU2xGJBDjgQA9XVuvji33AiAo8Yk5Y5961AhJNiCtSFulhqHO8RWfomDgI_-qd_8k0g:QUQ3MjNmeU04VW1obUpnTW0yU0lSNjhmTzN6aENJOHVsbUd4bG8zS0I1NmlnNzNfNDkxY0QyX002VkNzRmFDano1aVhKRWE0WTI0aXVQbVJLUmkwMkQzd3pWVTl0b1RlZzFqTXJWdXRqb0V2WnNoWXhvQ0JXbHM5cGh6MEV0Rmg5M1IwVXNtUHdBQVVfbHgwbktzMkxrMDd5SmpwV21VM0Zn
-.youtube.com        TRUE        /        TRUE        1749499893        YTSESSION-jnufdw        ANPz9Khk1vP4uU/U/nMSz/sIrLWjER3RlyQIVxNj9WgaFOZ4mtdlnl/afoBn98Ym2hN0uYHaQbMo30LDB2rMcat74pGSpmS5eiafrcA=
-.youtube.com        TRUE        /        TRUE        1784059785        PREF        tz=Asia.Calcutta&f7=100&f6=40000000
-.youtube.com        TRUE        /        FALSE        1781035789        SIDCC        AKEyXzWk6nDX53UbtokKdfHg8vf-Lpe-4lYceUuTUXT3LKJRsD-itG2It-TyXe3IFi4QqBLZJg
-.youtube.com        TRUE        /        TRUE        1781035789        __Secure-1PSIDCC        AKEyXzWiLTrx0RH9n7reI-zBdKehtARSZnQrC1XnOLINvvbpDHiq1HBAh_-ctRHrtzHw8gk5Fw
-.youtube.com        TRUE        /        TRUE        1781035789        __Secure-3PSIDCC        AKEyXzU2mD_F-kR74TE34fxTRppDR2r1apgCCf5bxWPpgpGr7jL_vF1b3HYYkH7vfLuzJLkF9w
+.youtube.com	TRUE	/	TRUE	1758270721	VISITOR_INFO1_LIVE	mmhYWeZQYgE
+.youtube.com	TRUE	/	TRUE	1758270721	VISITOR_PRIVACY_METADATA	CgJJThIEGgAgQQ%3D%3D
+.youtube.com	TRUE	/	TRUE	1758270721	__Secure-ROLLOUT_TOKEN	CPv46fSrgK3xFxCGleGS5Z-MAxjtovqS5Z-MAw%3D%3D
+.youtube.com	TRUE	/	TRUE	1782467564	PREF	tz=Asia.Calcutta&f7=100
+.youtube.com	TRUE	/	TRUE	1747909256	GPS	1
+.youtube.com	TRUE	/	TRUE	1779443559	__Secure-1PSIDTS	sidts-CjABjplskKg1Q_0gv-5DK-rxeS4Kv8KB9Hb_7iqsSouUfZkoW0ruufL6C1LMBeGa8GcQAA
+.youtube.com	TRUE	/	TRUE	1779443559	__Secure-3PSIDTS	sidts-CjABjplskKg1Q_0gv-5DK-rxeS4Kv8KB9Hb_7iqsSouUfZkoW0ruufL6C1LMBeGa8GcQAA
+.youtube.com	TRUE	/	FALSE	1782467570	HSID	AGLT44bExqoGEvbBz
+.youtube.com	TRUE	/	TRUE	1782467570	SSID	AGwg_8Z6g8cezPrVP
+.youtube.com	TRUE	/	FALSE	1782467570	APISID	-Mkl2dMdUWhZCLNt/AfSWr29lG-A_NlCME
+.youtube.com	TRUE	/	TRUE	1782467570	SAPISID	vSAolrOpyohGY_PV/AEJjZehQl9aHvQyeR
+.youtube.com	TRUE	/	TRUE	1782467570	__Secure-1PAPISID	vSAolrOpyohGY_PV/AEJjZehQl9aHvQyeR
+.youtube.com	TRUE	/	TRUE	1782467570	__Secure-3PAPISID	vSAolrOpyohGY_PV/AEJjZehQl9aHvQyeR
+.youtube.com	TRUE	/	TRUE	1782467562	LOGIN_INFO	AFmmF2swRAIgIpt4Pfr8VPUdoTatRx0jw5ROKieCcGiDlGxpgcTk-s4CIA4b5mE9jr1kfak7Rsd7YyNh66e3PdTk1TyAHrp1JAL1:QUQ3MjNmeVIzRl9UOTR2QjR2Uy1nXzNxS3lHdk1pN2piRC1EeHdpMVFTYW93aU1hb1d0alhBS0NtMzhVSjhsTnh4SjNvNnJsanY5RVpwaXhvNmJ0a0xVbllqRTNJWFg5ejZIWFFDRWdoZWJxaHlMOHRleGQwalNnNTFhdlBYYmx0Ry1nR0o0RE1YZVluMGtpclNWakxFYmlucFkyRU1aX3RB
+.youtube.com	TRUE	/	FALSE	1782467570	SID	g.a000xAgKnXXAd11Mgtn0XdJODcnFLuk0YQEa55C0xdj7xZ4SmRVml2mkAz8WbWu9ehEwauMBkgACgYKAUkSARQSFQHGX2MihZVXvZ0kLHAnvhZL-8-85BoVAUF8yKpMM9tcCqgJXri_GyvDpo2O0076
+.youtube.com	TRUE	/	TRUE	1782467570	__Secure-1PSID	g.a000xAgKnXXAd11Mgtn0XdJODcnFLuk0YQEa55C0xdj7xZ4SmRVmlkrI1uYvk8kvl1YkJH3-ZgACgYKAcMSARQSFQHGX2MiRg9s7-Y5AwWFn3KX75eBdxoVAUF8yKo5gTsX-R4pTIxEP52OhIWx0076
+.youtube.com	TRUE	/	TRUE	1782467570	__Secure-3PSID	g.a000xAgKnXXAd11Mgtn0XdJODcnFLuk0YQEa55C0xdj7xZ4SmRVm2WEU8UaNozUW6X69mePP_gACgYKAecSARQSFQHGX2Mihj4DeG2WBtta8DcGAPpYyhoVAUF8yKqZ890l2SlWChYL2d4bvO140076
+.youtube.com	TRUE	/	FALSE	1779443611	SIDCC	AKEyXzUX-5b7ZiPwrR8GUpCdZYxVyms6Xl6Tv_8NxJHaMicqU9JrUavszmRVbR7480xRF7Bpyw
+.youtube.com	TRUE	/	TRUE	1779443611	__Secure-1PSIDCC	AKEyXzXvBx4tXgrYv9M_SBsT0yhvPMVn6CTOetav3uJYep-ep8zF1dsJ80dBe5mpIbQRnycd
+.youtube.com	TRUE	/	TRUE	1779443611	__Secure-3PSIDCC	AKEyXzWKRQpgA0aOwDMpROtzigi4Vo6fXaAbNRH4_cZgE08kDtW2czIXyeidPlUIoHtU9QjZ
