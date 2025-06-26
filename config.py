@@ -9,10 +9,10 @@ load_dotenv()
 
 # Get this value from my.telegram.org/apps
 API_ID = int(getenv("API_ID", "20346025"))
-API_HASH = getenv("API_HASH", "d34558796860a173cb5c918968fe85a0 api hash")
+API_HASH = getenv("API_HASH", "d34558796860a173cb5c918968fe85a0")
 
 # Get your token from @BotFather on Telegram.
-BOT_TOKEN = getenv("BOT_TOKEN","7762008642:AAGzyNKl7npZviatZ7dRngbYxNtaAkQGYKE")
+BOT_TOKEN = getenv("BOT_TOKEN","8063486217:AAFP80GtSfAaDexuqJsnPauz0NcQAgsC8RY")
 
 # Get your mongo url from cloud.mongodb.com
 MONGO_DB_URI = getenv("MONGO_DB_URI", "mongodb+srv://knight4563:knight4563@cluster0.a5br0se.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
@@ -76,7 +76,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", 1073741824))
 
 # Get your pyrogram v2 session from @BRANDEDSTRINGSESSION_BOT on Telegram
 STRING1 = getenv("STRING_SESSION",  None)
-STRING2 = getenv("STRING_SESSION2", "BQE2dKkAueBVH8HaKDrq4jfnfxubMKzp7Jmo8coP-lY9e5futjkvevXDUBYYJXSYLKk-uM7jD3Y4r457fXPBWlPefN2m3KHxQ0tDk1IFIHYIuO6sJfsdJF4TMCkqfUKzQkQVrO9jlBvnnvxUjRrZV8LJduybFdH93Cq33WpNt8WrxPHnoGzE3rbqYc7GHRtZqw4BTyIDq8k9vjSsU7YMGpyBRr5QRdPRFJRmnYsNzr3gjblgVVevSrs_JPluyGiRqOVQWxZ-Oh8OOHKv697EfHt71MSGD7BV8qJTLFWemWoOKFq-ULBTUrXrbBFF1nSmtPjSR6Cz2oD-SxjR-aVaIumUcnzcxQAAAAHDEzCCAA")
+STRING2 = getenv("STRING_SESSION2", "BQE2dKkAIZv3Og5w6ModhJK6dH7UIcniF3yHxTqTnKR_06ly4RzMPQI7egGHrHyzcqYWzTSiVE50EGVgGh6pg5HYSEa7r9srsCt4k7mwb73Ek1BjjDd2wHk-p_VrhF9V5258MVQgyTUz12thnQdKhEZXT4htFObD9b1o7CztCHyOkumAjRQ3O0cPng7PPUXHGMYzhb3kJxUFBCmiIrY2F31WZ1hbWgWQo1OtohvU4fGyjqSDRhvsoNx7V8OgdX6hZKlX2Sc-UXricndMdQLMcz9NGM-RC8XsacP8Fuaivqb6pkMDp2swBAHINaeMf23XMiq2chQIjoV6Pwc4QAmKyNqDQZDv4gAAAAHDEzCCAA")
 STRING3 = getenv("STRING_SESSION3", None)
 STRING4 = getenv("STRING_SESSION4", None)
 STRING5 = getenv("STRING_SESSION5", None)
